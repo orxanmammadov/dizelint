@@ -2,6 +2,8 @@
   "name": "dizelint",
   "version": "0.14.0",
   "description": "Review missing translations, placeholders and ICU selectors in JSON, ARB, JavaScript, TypeScript, PHP, YAML and Android XML locale files, offline or in CI.",
+  "homepage": "https://orxanmammadov.github.io/dizelint/",
+  "bugs": "https://github.com/orxanmammadov/dizelint/issues",
   "license": "MIT",
   "type": "module",
   "keywords": [
