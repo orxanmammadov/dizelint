@@ -14,7 +14,7 @@ import az from '../examples/az.json';
 const $ = id => document.getElementById(id);
 const html = (id, content) => { $(id).innerHTML = content; };
 const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-let lang = 0;
+let lang = location.protocol === 'file:' || /^tr(?:-|$)/i.test(navigator.language) ? 0 : 1;
 const t = key => messages[lang][key];
 const entry = (name, text, absent = false) => ({ name, text, saved: text, undone: [], absent });
 function samples() {

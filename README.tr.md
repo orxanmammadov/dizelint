@@ -1,6 +1,6 @@
 # DizeLint
 
-[İngilizce kılavuz](README.md) · [Çevrimdışı uygulamayı indir](https://github.com/orxanmammadov/dizelint/raw/refs/heads/main/index.html)
+[**Tarayıcıda dene**](https://orxanmammadov.github.io/dizelint/) · [Çevrimdışı uygulamayı indir](https://github.com/orxanmammadov/dizelint/raw/refs/heads/main/index.html) · [İngilizce kılavuz](README.md)
 
 DizeLint, bir uygulamanın kaynak dil dosyasını (JSON, JavaScript, TypeScript, ARB, Android XML, PHP veya YAML) çevirileriyle karşılaştırır. Örneğin `{{city}}` değişkeni yanlışlıkla `{{şehir}}` olarak çevrildiyse bunu gösterir. Yüzde işaretinin Türkçede sayının önüne alınmasını hata saymaz.
 

@@ -1,12 +1,12 @@
 # DizeLint
 
-[**Download the offline app**](https://github.com/orxanmammadov/dizelint/raw/refs/heads/main/index.html) · [Türkçe](README.tr.md) · [Contributing](CONTRIBUTING.md)
+[**Try DizeLint in your browser**](https://orxanmammadov.github.io/dizelint/) · [Download for offline use](https://github.com/orxanmammadov/dizelint/raw/refs/heads/main/index.html) · [Türkçe](README.tr.md) · [Contributing](CONTRIBUTING.md)
 
 Find broken variables and missing keys in translated JSON, JavaScript, TypeScript, Flutter ARB, Android XML, PHP and YAML files before a release. Review suggested edits in your browser, or check a set of catalogs in CI. Both use the same JavaScript engine.
 
 For example, translating `{{city}}` as `{{şehir}}` breaks the connection to the application. Moving a percent sign from `{percent}%` to `%{percent}` is fine. DizeLint flags the first change and accepts the second.
 
-![DizeLint showing the progress of two languages and proposing a variable correction](preview.png)
+[![DizeLint showing the progress of two languages and proposing a variable correction](preview.png)](https://orxanmammadov.github.io/dizelint/)
 
 ## Check a GitHub project
 

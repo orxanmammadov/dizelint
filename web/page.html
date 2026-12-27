@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
-<title>DizeLint · Çeviri denetimi</title>
+<title>DizeLint · Translation checker</title>
+<meta name="description" content="Check translations for missing keys, broken placeholders and ICU plural errors. Try a sample or open your own files locally in the browser.">
+<meta property="og:title" content="DizeLint · Translation checker">
+<meta property="og:description" content="Find missing translations and broken variables before release. Try the built-in sample, then check your own files on your device.">
+<meta property="og:image" content="https://orxanmammadov.github.io/dizelint/preview.png">
 <style>/*STYLE*/</style>
 </head>
 <body>
@@ -42,7 +46,11 @@
     </aside>
     <section id="detail" aria-live="polite"></section>
   </section>
-  <footer class="row"><span id="note"></span><div class="spacer"></div><button id="licenses" class="quiet"></button></footer>
+  <footer class="row">
+    <span id="note"></span><div class="spacer"></div>
+    <a class="quiet" href="https://github.com/orxanmammadov/dizelint" target="_blank" rel="noreferrer">GitHub</a>
+    <button id="licenses" class="quiet"></button>
+  </footer>
 </main>
 <dialog id="modal"><div class="row"><h2 id="modalTitle"></h2><div class="spacer"></div><button class="square" id="close"></button></div><div id="body"></div></dialog>
 <div id="toast" role="status"></div>
